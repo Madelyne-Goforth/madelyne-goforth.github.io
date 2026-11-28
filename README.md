@@ -1,0 +1,1 @@
+Personal academic website. Run `python3 -m http.server 8080` in this folder and open http://localhost:8080. For GitHub Pages publish the root of main. No build dependencies. Public CV has phone number redacted. Research photos omitted pending clearance.
