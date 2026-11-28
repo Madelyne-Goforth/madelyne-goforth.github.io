@@ -2,8 +2,8 @@
 figure{margin:0}figure img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}figcaption{font-size:12px;color:#68766b;margin-top:6px}footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}article h3{color:#35634e}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:2px solid #35634e;outline-offset:4px}@media(max-width:650px){figure{max-width:220px}nav div{gap:12px}}
 /* Coastal academic palette */
 body{background:#f7f5f0;color:#243b4b}
-header{background:#f7f5f0;color:#243b4b;border-bottom:1px solid #d9dedf}
-nav a,nav .brand{color:#243b4b}nav a[aria-current]{color:#315b72;border-color:#456779}
+header{background:#243b4b;color:#fff;border-bottom:1px solid #243b4b}
+nav{padding-top:15px;padding-bottom:15px}nav a{color:#e1e8ec}nav .brand{color:#fff}nav a[aria-current]{color:#fff;border-color:#a5b5bc}nav a:focus-visible{outline-color:#fff}
 h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.025em}
 a,article h3{color:#315b72}a:focus-visible{outline-color:#315b72}
 .label,.muted,figcaption,footer{color:#536775}
